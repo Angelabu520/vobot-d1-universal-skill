@@ -1,0 +1,4 @@
+interface:
+  display_name: "VOBOT D1 Universal"
+  short_description: "Build generic VOBOT D1 apps and BLE workflows"
+  default_prompt: "Use $vobot-d1-universal to build a generic VOBOT D1 app with correct UI, hardware, BLE, and deployment guidance."
